@@ -35,7 +35,7 @@ Coming soon! Stay tuned as I build and share my projects.
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/bhuvana
+- GitHub: https://github.com/bhuvaneswariyallavula4-eng
 - LinkedIn: linkedin.com/in/yallavula-bhuvaneswari-01353b34a
 
 ---
